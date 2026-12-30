@@ -33,5 +33,3 @@ Sau khi thanh toán, người dùng có thể cập nhật ngày trả thực t�
 ## Quản lý doanh thu
 Chọn Doanh thu để xem tổng tiền và thông tin liên quan đến các phiếu thuê. Dữ liệu doanh thu được lấy từ các phiếu thuê và chi tiết phiếu thuê trong CSDL.
 
-Link SQL của QLGameDb
-https://drive.google.com/file/d/1u5S5hgOCsERItBxt0aSvOeD3E_9N3UXK/view?usp=drive_link
